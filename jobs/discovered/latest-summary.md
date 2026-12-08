@@ -1,9 +1,9 @@
 # Daily Job Discovery Summary
 
-- Run time: `2026-12-06T19:45:13`
+- Run time: `2026-12-08T01:02:45`
 - Providers: `serpapi, career-pages`
 - Minimum score kept: `3.20`
-- New leads scanned: `0`
+- New leads scanned: `1`
 - Leads kept: `0`
 
 ## Career Page Scan
