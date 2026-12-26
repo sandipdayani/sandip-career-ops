@@ -1,11 +1,10 @@
 # Daily Job Discovery Summary
 
-- Run time: `2026-12-25T18:10:44`
+- Run time: `2026-12-26T17:12:15`
 - Providers: `serpapi, career-pages`
 - Minimum score kept: `3.20`
-- New leads scanned: `2`
-- Leads kept: `1`
-- Discovery CSV: `jobs/discovered/20261225-job-leads.csv`
+- New leads scanned: `0`
+- Leads kept: `0`
 
 ## Career Page Scan
 
@@ -16,8 +15,13 @@
 - Candidate job links: `85`
 - Relevant leads before scoring: `60`
 
-## Ranked Leads
+## Result
 
-| Score | Track | Recommendation | Company | Title | Location | Report |
-|---:|---|---|---|---|---|---|
-| 3.24 | academic | Maybe / monitor | Periodiclabs | [Computational Scientist, Structural & Thermal](https://talents.vaia.com/companies/periodiclabs/edison/computational-scientist-structural-thermal-213262384) | Edison, GA | `jobs/evaluated/20261225-1810-periodiclabs-computational-scientist-structural-thermal.md` |
+No strong leads were kept in this run.
+
+Most likely causes:
+
+- no search API key was configured;
+- career pages were blocked or JavaScript-rendered;
+- found links were category pages rather than full job descriptions;
+- found jobs scored below the threshold.
